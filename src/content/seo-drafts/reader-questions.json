@@ -774,5 +774,37 @@
   "answer": "Bilkul possible hai: WhatsApp Business ka free catalogue, Instagram ki reach, aur kuch platforms ke free store plan. Chhota range chuno, daylight photos, price saaf dikhao, aur har order ka ek confirmation message. Delivery aur payment ka kharcha har raaste mein lagta hai — woh business ka cost hai, platform ka nahi. Jab chats sambhalna mushkil ho jaaye, store par shift karo aur WhatsApp baat-cheet ke liye rakho.",
   "next": "/guides/choosing-and-designing-store/",
   "nextLabel": "Compare store choices step by step"
+ },
+ {
+  "route": "/blog/how-to-keep-a-customer-list-for-a-small-business/",
+  "hub": "selling-online",
+  "question": "What is the easiest way to keep a customer list for a small business?",
+  "answer": "Keep one list with three things per customer: name, mobile number and roughly what they spent, somewhere you can message from. WhatsApp labels and a paper register can’t show spend or message everyone. In the oBizee app, Reach Out → Customers → Import takes pasted lines from notes or WhatsApp, so moving your existing customers takes a few minutes.",
+  "next": "/guides/selling-online/",
+  "nextLabel": "More guides on selling online"
+ },
+ {
+  "route": "/blog/how-to-get-repeat-customers-for-an-instagram-or-whatsapp-shop/",
+  "hub": "selling-online",
+  "question": "How do I get repeat customers for an Instagram or WhatsApp shop?",
+  "answer": "Put every past buyer on one list, send them your shop link, then follow up personally with your top customers and with people who went quiet. On oBizee, customers who come back bring in more than half of what shops sell, so past buyers are usually the fastest growth available.",
+  "next": "/guides/selling-online/",
+  "nextLabel": "More guides on selling online"
+ },
+ {
+  "route": "/blog/send-your-shop-link-to-all-your-customers-on-whatsapp/",
+  "hub": "selling-online",
+  "question": "How do I send my shop link to all my customers on WhatsApp without a broadcast list?",
+  "answer": "Send each customer a short personal message from your own WhatsApp. A broadcast only reaches people who saved your number, and a group shows everyone’s number. In oBizee, after you import your customers, Send your store link opens WhatsApp for each one with the message and link already written: one tap each.",
+  "next": "/guides/selling-online/",
+  "nextLabel": "More guides on selling online"
+ },
+ {
+  "route": "/blog/find-your-best-customers-simple-spend-list/",
+  "hub": "selling-online",
+  "question": "How do I find my best customers as a small business?",
+  "answer": "List each customer’s name, mobile number and roughly what they spent, then sort by spend. The few at the top are your best customers: message them first when you have something new. oBizee counts spend you import from before you joined, so your biggest buyers show up as top customers from day one.",
+  "next": "/guides/selling-online/",
+  "nextLabel": "More guides on selling online"
  }
 ]

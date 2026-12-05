@@ -398,5 +398,37 @@
     "minutes": 6,
     "title": "Online store kaise banaye, bina paise kharch kiye: step-by-step plan",
     "description": "Ghar baithe online store shuru karne ka seedha tareeka — free mein kya possible hai, kis cheez par paisa lagta hai, WhatsApp-Instagram se store tak ka safar, aur pehle das orders ka plan."
+  },
+  {
+    "id": 370,
+    "route": "/blog/how-to-keep-a-customer-list-for-a-small-business/",
+    "category": "Growth",
+    "title": "How to keep a customer list for a small business (WhatsApp, notebook or app)",
+    "description": "Your customers are in chats, a register and your memory. Compare the three ways to keep a customer list, what to record, and how to move it into one place in minutes.",
+    "minutes": 6
+  },
+  {
+    "id": 371,
+    "route": "/blog/how-to-get-repeat-customers-for-an-instagram-or-whatsapp-shop/",
+    "category": "Growth",
+    "title": "How to get repeat customers for an Instagram or WhatsApp shop",
+    "description": "On oBizee, customers who come back bring in more than half of what shops sell. Four steps to bring past buyers back: one list, your shop link, top customers, quiet ones.",
+    "minutes": 5
+  },
+  {
+    "id": 372,
+    "route": "/blog/send-your-shop-link-to-all-your-customers-on-whatsapp/",
+    "category": "WhatsApp",
+    "title": "How to send your shop link to all your customers on WhatsApp, without a broadcast list",
+    "description": "Broadcasts miss customers who never saved your number, and groups expose everyone’s number. Send each customer a personal message with your shop link, one tap each.",
+    "minutes": 5
+  },
+  {
+    "id": 373,
+    "route": "/blog/find-your-best-customers-simple-spend-list/",
+    "category": "Growth",
+    "title": "Find your best customers: a simple spend list for home businesses",
+    "description": "Name, mobile and roughly what each customer spent is all you need to see your top customers. Build the list from what you have and know who to message first.",
+    "minutes": 4
   }
 ]
