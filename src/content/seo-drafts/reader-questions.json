@@ -779,7 +779,7 @@
   "route": "/blog/how-to-keep-a-customer-list-for-a-small-business/",
   "hub": "selling-online",
   "question": "What is the easiest way to keep a customer list for a small business?",
-  "answer": "Keep one list with three things per customer: name, mobile number and roughly what they spent, somewhere you can message from. WhatsApp labels and a paper register can’t show spend or message everyone. In the oBizee app, Reach Out → Customers → Import takes pasted lines from notes or WhatsApp, so moving your existing customers takes a few minutes.",
+  "answer": "Keep one list with three things per customer: name, mobile number and roughly what they spent, somewhere you can message from. WhatsApp labels and a paper register can’t show spend or message everyone. In the oBizee app, Reach Out → Customers → Import takes pasted lines or up to 10 photos of your register at once, so moving your existing customers takes a few minutes.",
   "next": "/guides/selling-online/",
   "nextLabel": "More guides on selling online"
  },
