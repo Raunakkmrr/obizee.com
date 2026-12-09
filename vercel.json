@@ -1,0 +1,42 @@
+{
+  "$schema": "https://openapi.vercel.sh/vercel.json",
+  "framework": "nextjs",
+  "buildCommand": "npm run build && npm run test:content-release && npm run test:visibility && npm run test:buyer-fit",
+  "redirects": [
+    {
+      "source": "/:path((?!\\.well-known/).*)",
+      "has": [{ "type": "host", "value": "obizee.com" }],
+      "destination": "https://www.obizee.com/:path",
+      "statusCode": 301
+    },
+    { "source": "/compare/obizee-vs-dm2buy", "destination": "/dm2buy-alternative/", "statusCode": 301 },
+    { "source": "/compare/obizee-vs-dm2buy/", "destination": "/dm2buy-alternative/", "statusCode": 301 },
+    { "source": "/compare/obizee-vs-shopify", "destination": "/shopify-alternative/", "statusCode": 301 },
+    { "source": "/compare/obizee-vs-shopify/", "destination": "/shopify-alternative/", "statusCode": 301 },
+    { "source": "/compare/best-free-dm2buy-alternative", "destination": "/dm2buy-free-alternative/", "statusCode": 301 },
+    { "source": "/compare/best-free-dm2buy-alternative/", "destination": "/dm2buy-free-alternative/", "statusCode": 301 },
+    { "source": "/compare/best-shopify-alternatives-india", "destination": "/shopify-alternatives-india/", "statusCode": 301 },
+    { "source": "/compare/best-shopify-alternatives-india/", "destination": "/shopify-alternatives-india/", "statusCode": 301 },
+    { "source": "/compare/obizee-vs-dm2buy-2", "destination": "/dm2buy-alternative/", "statusCode": 301 },
+    { "source": "/compare/obizee-vs-dm2buy-2/", "destination": "/dm2buy-alternative/", "statusCode": 301 },
+    { "source": "/blog/why-obizee-charges-only-1-percent", "destination": "/blog/why-obizee-is-free-until-50000/", "statusCode": 301 },
+    { "source": "/blog/why-obizee-charges-only-1-percent/", "destination": "/blog/why-obizee-is-free-until-50000/", "statusCode": 301 }
+  ],
+  "headers": [
+    {
+      "source": "/:path*.(js|css|png|jpg|jpeg|webp|svg|woff2)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=31536000, immutable" }]
+    },
+    {
+      "source": "/:path*.(html|xml)",
+      "headers": [{ "key": "Cache-Control", "value": "public, max-age=3600, s-maxage=86400" }]
+    },
+    {
+      "source": "/.well-known/apple-app-site-association",
+      "headers": [
+        { "key": "Content-Type", "value": "application/json" },
+        { "key": "Cache-Control", "value": "public, max-age=3600" }
+      ]
+    }
+  ]
+}
