@@ -189,7 +189,7 @@ const CompareShopify = () => {
         { feature: "Cheapest way to stay", obizee: { s: "yes", t: "Still ₹0/month, at every volume, forever" }, rival: { s: "no", t: "₹1,499/mo. The permanent ₹399 Starter plan was withdrawn in India in 2026" } },
         { feature: "A month with no orders", obizee: { s: "yes", t: "Costs you nothing" }, rival: { s: "no", t: "The full plan fee, charged anyway" } },
         { feature: "Platform cut per order", obizee: { s: "yes", t: "1%, capped at ₹10 — and ₹0 before ₹50,000" }, rival: { s: "no", t: "2% on Basic, on top of your gateway's own fee" } },
-        { feature: "Native payment processing", obizee: { s: "yes", t: "Razorpay and Paytm connected for you" }, rival: { s: "no", t: "Shopify Payments does not operate in India" } },
+        { feature: "Online payments in India", obizee: { s: "yes", t: "Your own Razorpay or Paytm account, connected" }, rival: { s: "no", t: "Shopify Payments does not operate in India" } },
         { feature: "Cost to build and publish", obizee: { s: "yes", t: "₹0, and the store is live in 2 minutes" }, rival: { s: "partial", t: "₹0 to build — the subscription still runs" } },
       ],
     },
@@ -984,7 +984,7 @@ const CompareShopify = () => {
             </div>
 
             <p className="mx-auto max-w-2xl text-center text-[13.5px] leading-relaxed text-gray-400">
-              Not a trial. Not a limited tier. Every courier, all five payment gateways, Instagram and
+              Not a trial. Not a limited tier. Every courier, the Razorpay and Paytm integrations, Instagram and
               WhatsApp forms, <span className="font-semibold text-white">unlimited products</span>, your{" "}
               <span className="font-semibold text-white">mapped custom domain</span>, GST invoicing,
               expenses, vendors and staff accounts are switched on the whole time —{" "}

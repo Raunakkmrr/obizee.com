@@ -55,7 +55,7 @@ const CompareDM2buy = () => {
       icon: Wallet,
       tone: { label: "text-blue-700", chip: "bg-blue-50 text-blue-700 ring-blue-200", rule: "bg-blue-500", hover: "hover:border-blue-300" },
       items: [
-        { logo: "/partner-logos/razorpay.svg", name: "Razorpay", how: "UPI, cards, net banking and wallets at checkout. Already connected — you never open a gateway account.", site: "razorpay.com" },
+        { logo: "/partner-logos/razorpay.svg", name: "Razorpay", how: "UPI, cards, net banking and wallets at checkout, paid into your own Razorpay account.", site: "razorpay.com" },
         { logo: "/partner-logos/paytm.svg", name: "Paytm", how: "Wallet and UPI checkout on the same order, switchable per store.", site: "paytm.com" },
         { logo: "/partner-logos/phonepe.svg", name: "PhonePe", how: "UPI, cards and wallets for buyers who already keep PhonePe on their phone.", site: "phonepe.com" },
         { logo: "/partner-logos/cashfree.png", name: "Cashfree", how: "UPI, cards, net banking and pay-later options at checkout.", site: "cashfree.com" },
@@ -169,7 +169,7 @@ const CompareDM2buy = () => {
     {
       group: "Payments & storefront",
       rows: [
-        { feature: "Payment gateways", obizee: { s: "yes", t: "Razorpay and Paytm, already connected" }, rival: { s: "partial", t: "Available, you set it up separately" } },
+        { feature: "Payment gateways", obizee: { s: "yes", t: "Your own Razorpay or Paytm account, connected" }, rival: { s: "partial", t: "Available, you set it up separately" } },
         { feature: "Auto-generated website", obizee: { s: "yes", t: "yourname.obizee.com, live in 2 minutes" }, rival: { s: "yes", t: "A hosted catalog page" } },
         { feature: "Custom order forms", obizee: { s: "yes", t: "Your own fields — size, flavour, delivery date, engraving" }, rival: { s: "no", t: "Fixed catalog checkout" } },
         { feature: "Custom domain", obizee: { s: "yes", t: "FREE — DNS and SSL mapped for you" }, rival: { s: "no", t: "Not mapped for you" } },
@@ -230,7 +230,7 @@ const CompareDM2buy = () => {
   const faqs = [
     {
       question: "What is the best DM2Buy alternative in India?",
-      answer: "oBizee. It does everything a catalog link does — an Instagram-ready storefront, order collection, a shareable link — and then keeps going: Delhivery, DTDC, Blue Dart and India Post shipping, same-day hyperlocal delivery through Borzo and Shadowfax, Razorpay and Paytm built in, plus expenses, vendors, staff accounts and analytics. You are not charged anything until your store has taken ₹50,000 in orders.",
+      answer: "oBizee. It does everything a catalog link does — an Instagram-ready storefront, order collection, a shareable link — and then keeps going: Delhivery, DTDC, Blue Dart and India Post shipping, same-day hyperlocal delivery through Borzo and Shadowfax, your own Razorpay or Paytm account connected, plus expenses, vendors, staff accounts and analytics. You are not charged anything until your store has taken ₹50,000 in orders.",
     },
     {
       question: "Do I need a GST number to start selling?",
@@ -411,7 +411,7 @@ const CompareDM2buy = () => {
                 </span>{" "}
                 Not a trial and not a cut-down tier: every feature stays switched on. It does what a
                 DM2Buy catalog link does, then keeps going — Delhivery, DTDC, Blue Dart and India Post
-                shipping with live rate comparison, Razorpay and Paytm built in, and a custom domain
+                shipping with live rate comparison, your own Razorpay or Paytm account connected, and a custom domain
                 registered in your own name. {TOTAL_MERCHANT_COUNT} merchants sell on it today;{" "}
                 {MILESTONE_MERCHANT_COUNT} have passed ₹50,000.
               </p>
@@ -861,7 +861,7 @@ const CompareDM2buy = () => {
             </div>
 
             <p className="mx-auto max-w-2xl text-center text-[13.5px] leading-relaxed text-gray-400">
-              Not a trial. Not a limited tier. Every courier, both payment gateways, Instagram and
+              Not a trial. Not a limited tier. Every courier, both payment integrations, Instagram and
               WhatsApp forms, <span className="font-semibold text-white">unlimited products</span>, your{" "}
               <span className="font-semibold text-white">mapped custom domain</span>, expenses, vendors
               and staff accounts are switched on the whole time —{" "}

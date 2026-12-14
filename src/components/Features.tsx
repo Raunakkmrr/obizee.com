@@ -16,7 +16,7 @@ const Features = ({headingLevel='h2'}:{headingLevel?:'h1'|'h2'}) => {
     { icon: Truck, title: "Multi-Courier Shipping Built-in", description: "Delhivery, DTDC, Blue Dart, India Post and more. Compare live rates, pick the cheapest per order, generate AWB, schedule pickups and share tracking — no Shiprocket subscription needed.", highlight: "Ship Instantly" },
     { icon: Zap, title: "Same-Day Hyperlocal Delivery", description: "Deliver within your city in hours, not days. Borzo and Shadowfax riders booked straight from the app — the difference between a cake order you can take and one you have to refuse.", highlight: "Same Day" },
     { icon: Smartphone, title: "Sell on WhatsApp & Instagram", description: "Take orders from Instagram DMs and WhatsApp. Share order forms, manage everything from one dashboard.", highlight: "Multi-Channel" },
-    { icon: CreditCard, title: "Razorpay & Paytm Built-in", description: "Accept UPI, cards, net banking and wallets from day one. Payment gateway from 1% per transaction, hosted checkout and automatic reconciliation — no separate gateway account to open.", highlight: "From 1%" },
+    { icon: CreditCard, title: "Paid Into Your Own Account", description: "Customers pay by UPI, cards, net banking or wallets straight into your own Paytm or Razorpay merchant account. We help you apply for a Paytm account in your name, or connect the Razorpay account you already have. oBizee never holds your money.", highlight: "Paid To You" },
     { icon: TrendingUp, title: "Business Analytics", description: "Revenue, expenses, net profit snapshots. Product-level insights and custom date range reports.", highlight: "Data-Driven" },
   ];
 

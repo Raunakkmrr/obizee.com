@@ -205,7 +205,7 @@ const stepMediaById: Record<string, StepMediaSlide[]> = {
       src: "/step-media/Payment_settings.PNG",
       alt: "Payment settings screen",
       label: "Payment Controls",
-      note: "Configure payment handling for order settlement.",
+      note: "Connect your own payment account so customers pay you directly.",
     },
   ],
   "step-06": [

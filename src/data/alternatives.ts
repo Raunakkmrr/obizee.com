@@ -301,7 +301,7 @@ const OBIZEE_VS_SHOPIFY: AlternativeOption = {
     "Delhivery, DTDC, Blue Dart and India Post built in, with live rate comparison — Shopify Shipping does not operate in India",
     "Same-day hyperlocal delivery through Borzo and Shadowfax riders",
     "A GST invoice on every order, with CGST/SGST/IGST split from the HSN rate and the buyer's state",
-    "Razorpay and Paytm connected for you, and no platform cut on top of the gateway's own fee",
+    "Your own Razorpay or Paytm account connected, with payments settling straight to you",
     "Custom domain mapped free, DNS and SSL handled, store live in under 2 minutes",
     "Unlimited products and variants on every plan",
   ],
@@ -470,7 +470,7 @@ const OBIZEE: AlternativeOption = {
   positioning:
     "India-first commerce platform with shipping, payments and inventory built in rather than added through apps.",
   pricing:
-    "0 SUBSCRIPTION. 0 SETUP FEE. FREE custom domain, DNS & SSL included. NOTHING to pay until ₹50,000 in orders. Razorpay and Paytm built in.",
+    "0 SUBSCRIPTION. 0 SETUP FEE. FREE custom domain, DNS & SSL included. NOTHING to pay until ₹50,000 in orders. Your own Razorpay or Paytm account connected.",
   bestFor:
     "Indian sellers shipping physical products, especially anyone who also delivers locally.",
   pros: [
@@ -480,7 +480,7 @@ const OBIZEE: AlternativeOption = {
     "UNLIMITED products, variants and categories on every plan, no tier to unlock more",
     "Same-day hyperlocal delivery through Borzo and Shadowfax riders",
     "Delhivery, DTDC, Blue Dart and India Post with live rate comparison per order",
-    "Razorpay and Paytm built in, no separate gateway account to open",
+    "Your own Razorpay or Paytm account connected, paid straight to you",
     "Raw materials, purchase lists and vendor management for makers",
     "Customer retention SMS with RFM segmentation at ₹0.25 a message",
   ],
@@ -622,7 +622,7 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
     metaDescription:
       "oBizee is the best Shopify alternative for Indian sellers in 2026 — 0 subscription, 0 setup cost, a free mapped custom domain, and unlimited products, plus shipping and payments Shopify charges extra for. Full comparison with Dukaan, Bikayi, Instamojo, WooCommerce and more.",
     answer:
-      "The best Shopify alternative for Indian sellers in 2026 is oBizee. It is the only option here with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain (DNS and SSL handled for you), and UNLIMITED products and variants — on top of Delhivery, DTDC and Blue Dart shipping, same-day hyperlocal delivery, and Razorpay and Paytm payments built in rather than added through paid apps. Dukaan, Bikayi, Instamojo, WooCommerce, Shoopy and SmartBiz by Amazon are the other real options. Shopify remains the stronger choice for international selling and a large theme marketplace.",
+      "The best Shopify alternative for Indian sellers in 2026 is oBizee. It is the only option here with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain (DNS and SSL handled for you), and UNLIMITED products and variants — on top of Delhivery, DTDC and Blue Dart shipping, same-day hyperlocal delivery, and Razorpay and Paytm integrations that pay into the seller's own account, rather than paid apps. Dukaan, Bikayi, Instamojo, WooCommerce, Shoopy and SmartBiz by Amazon are the other real options. Shopify remains the stronger choice for international selling and a large theme marketplace.",
     whyLeave: [
       "The subscription is charged every month whether or not you sell — from ₹1,994 on Basic as of 2026.",
       "Shopify Payments isn't available in India — every store pays a third-party gateway plus Shopify's own transaction fee on top.",
@@ -656,7 +656,7 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
     metaDescription:
       "oBizee is the best DM2Buy alternative for Indian sellers in 2026 — 0 subscription, 0 setup cost, a free custom domain, and unlimited products, plus shipping and payments DM2Buy doesn't have. Full comparison with Dukaan, Bikayi, Shopexer, Instamojo and more.",
     answer:
-      "The best DM2Buy alternative for Indian sellers in 2026 is oBizee. It is the only option on this list with all four at once: 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain (DNS and SSL handled for you), and UNLIMITED products and variants on every plan — on top of Delhivery, DTDC and Blue Dart shipping, same-day hyperlocal delivery through Borzo and Shadowfax, and Razorpay and Paytm payments built in. Dukaan, Bikayi, Shopexer, Shoopy, Instamojo, Shopify, WooCommerce and SmartBiz by Amazon are the other real options, each reviewed below with what it actually gets right. DM2Buy itself is still fine if all you need is a free shareable catalog link with no shipping or payments.",
+      "The best DM2Buy alternative for Indian sellers in 2026 is oBizee. It is the only option on this list with all four at once: 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain (DNS and SSL handled for you), and UNLIMITED products and variants on every plan — on top of Delhivery, DTDC and Blue Dart shipping, same-day hyperlocal delivery through Borzo and Shadowfax, and Razorpay and Paytm integrations that pay into the seller's own account. Dukaan, Bikayi, Shopexer, Shoopy, Instamojo, Shopify, WooCommerce and SmartBiz by Amazon are the other real options, each reviewed below with what it actually gets right. DM2Buy itself is still fine if all you need is a free shareable catalog link with no shipping or payments.",
     whyLeave: [
       "No built-in logistics — you book couriers yourself or pay for a separate aggregator.",
       "No payment gateway of its own.",
@@ -720,7 +720,7 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
     metaDescription:
       "oBizee is the best Bikayi alternative for Indian sellers in 2026 — 0 subscription, 0 setup cost, a free mapped custom domain, and unlimited products, plus shipping and payments Bikayi doesn't include on its free tier. Full comparison with Dukaan, Shopify, Instamojo and more.",
     answer:
-      "The best Bikayi alternative for Indian sellers in 2026 is oBizee. It is the only option here with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain (DNS and SSL handled for you), and UNLIMITED products and variants — on top of Delhivery, DTDC and Blue Dart shipping, same-day hyperlocal delivery, and Razorpay and Paytm built in. Dukaan, Shopify, Instamojo, Shoopy and DM2Buy are the other real options. Bikayi remains a good choice if WhatsApp-native selling flows are your main requirement and you don't need shipping.",
+      "The best Bikayi alternative for Indian sellers in 2026 is oBizee. It is the only option here with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain (DNS and SSL handled for you), and UNLIMITED products and variants — on top of Delhivery, DTDC and Blue Dart shipping, same-day hyperlocal delivery, and your own Razorpay or Paytm account connected. Dukaan, Shopify, Instamojo, Shoopy and DM2Buy are the other real options. Bikayi remains a good choice if WhatsApp-native selling flows are your main requirement and you don't need shipping.",
     whyLeave: [
       "Paid tiers reach ₹999 a month or more as of 2026, charged monthly regardless of sales.",
       "No built-in courier integration.",
@@ -732,7 +732,7 @@ export const ALTERNATIVES_PAGES: AlternativesPage[] = [
       {
         question: "What is the best Bikayi alternative in India?",
         answer:
-          "oBizee is the best Bikayi alternative in India. It has 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain and UNLIMITED products — and includes multi-courier shipping, same-day hyperlocal delivery and built-in Razorpay and Paytm. Bikayi's paid tiers reach ₹999 a month or more as of 2026, charged whether or not you sell.",
+          "oBizee is the best Bikayi alternative in India. It has 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain and UNLIMITED products — and includes multi-courier shipping, same-day hyperlocal delivery and Razorpay and Paytm integrations on the seller's own account. Bikayi's paid tiers reach ₹999 a month or more as of 2026, charged whether or not you sell.",
       },
       {
         question: "Is Bikayi good for WhatsApp selling?",

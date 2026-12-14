@@ -235,7 +235,7 @@ const BlogPost5 = () => {
       <h3>How oBizee handles the same list</h3>
       <ul>
         <li>
-          Razorpay and Paytm are built in — 0 setup, no separate gateway approval to wait on. oBizee's
+          Razorpay and Paytm connect to your own merchant account, and payments settle straight to you. oBizee's
           own platform fee is capped, not a percentage that grows with revenue the way Shopify's does
           (see <Link href="/pricing">Pricing</Link> for the structure).
         </li>
@@ -274,7 +274,7 @@ const BlogPost5 = () => {
               ["Custom domain mapping", "Domain bought and connected separately", "FREE — DNS & SSL handled for you"],
               ["Free until", "3-day trial", "₹50,000 in orders"],
               ["Mobile app management", "Yes", "Yes (mobile-first)"],
-              ["Payment gateway", "Shopify Payments not available in India — 3rd party only", "Razorpay + Paytm built in"],
+              ["Payment gateway", "Shopify Payments not available in India — 3rd party only", "Your own Razorpay or Paytm account, connected"],
               ["Best for", "Large/international businesses", "Small-medium Indian sellers"],
               ["App ecosystem", "Thousands of apps", "Core features built-in"],
             ].map(([feature, shopify, obizee]) => (

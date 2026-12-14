@@ -13,8 +13,8 @@ const Pricing = () => {
     "Full platform access at no platform fee until ₹50,000 in orders",
     "After ₹50,000 in orders: 1% charged per successful order",
     "Per-order fee is capped at maximum ₹10",
-    "Payment gateway from 1% per transaction (Paytm 1%, Razorpay 2%)",
-    "Razorpay and Paytm built in — no separate gateway account setup",
+    "Gateway fees are charged by Paytm or Razorpay on your own merchant account, at their rates",
+    "We help you open your own Paytm account, or connect your Razorpay account",
     "No setup fee and no monthly subscription lock-in",
     "Works for low and high order values with predictable cost",
     "Built for Indian merchants running daily order operations",
@@ -36,11 +36,11 @@ const Pricing = () => {
     },
     {
       question: "What exactly is the platform fee after ₹50,000?",
-      answer: "Once your store has taken ₹50,000 in orders, the platform fee is 1% per successful order with a maximum cap of ₹10 for each order.",
+      answer: "Once your store has taken ₹50,000 in orders, the platform fee is 1% per successful order with a maximum cap of ₹10 for each order. It is billed to your oBizee account with a GST invoice; it is never deducted from your customers' payments.",
     },
     {
       question: "What do payment gateway charges cost?",
-      answer: "Payment gateway charges start at 1% per transaction on Paytm and 2% on Razorpay. This is charged by the gateway and is separate from oBizee's platform fee. Both gateways are built in, so you do not need to set up or pay for a separate account.",
+      answer: "Paytm or Razorpay charge their own fee on your own merchant account, at the rate in your agreement with them. oBizee does not set it and takes no share of it. Customer payments settle from the gateway straight to your bank account and never pass through oBizee.",
     },
     {
       question: "Do I pay fee on failed or canceled orders?",

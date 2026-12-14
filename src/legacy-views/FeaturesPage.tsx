@@ -30,8 +30,8 @@ const FeaturesPage = () => {
       answer: "Yes. oBizee includes full inventory management with stock tracking, product categories, and real-time updates across all your sales channels.",
     },
     {
-      question: "Does oBizee support payment processing?",
-      answer: "Yes. oBizee supports hosted payment processing with UPI, cards, net banking, and wallet options via integrated payment gateway. Transaction visibility is available in the dashboard.",
+      question: "Can my customers pay online on oBizee?",
+      answer: "Yes. oBizee connects your own Razorpay or Paytm merchant account to your store, so customers pay by UPI, cards, net banking or wallets directly to you. oBizee never holds or settles the money; you see each payment's status in the dashboard.",
     },
     {
       question: "Can I track my business performance on oBizee?",
@@ -76,16 +76,16 @@ const FeaturesPage = () => {
               <div className="bg-gradient-to-br from-orange-50 to-white border border-orange-100 rounded-3xl p-5 sm:p-8">
                 <h2 id="payment-processing-heading" className="text-2xl sm:text-3xl font-bold text-gray-900 mb-4 flex items-center">
                   <CreditCard className="w-7 h-7 text-orange-600 mr-3" aria-hidden="true" />
-                  Payment Processing
+                  Online Payments, Into Your Own Account
                 </h2>
                 <p className="text-gray-700 mb-5">
-                  oBizee supports hosted payment processing flow for Indian merchants using UPI, cards, net banking, and wallet options via
-                  payment gateway integration.
+                  oBizee connects your store to your own Paytm or Razorpay merchant account. Customers pay by UPI, cards, net banking or
+                  wallets on the gateway's hosted page, and the gateway settles the money straight to you. oBizee never holds it.
                 </p>
-                <ul className="space-y-2.5" role="list" aria-label="Payment processing capabilities">
+                <ul className="space-y-2.5" role="list" aria-label="Online payment capabilities">
                   {[
-                    "Hosted checkout redirection model to reduce card-data exposure on merchant systems.",
-                    "Payment status reconciliation using callback/webhook confirmation.",
+                    "Card details are entered on the gateway's hosted payment page, never on oBizee.",
+                    "Order payment status updates from the gateway's signed confirmation.",
                     "Merchant-level transaction visibility inside oBizee dashboard.",
                   ].map((item) => (
                     <li key={item} className="flex items-start text-gray-700" role="listitem">

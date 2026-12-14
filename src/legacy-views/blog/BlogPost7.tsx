@@ -143,7 +143,7 @@ const BlogPost7 = () => {
             <FeatureRow feature="AWB generation" dm2buy="Manual/external" obizee="In-app" winner="obizee" />
             <FeatureRow feature="Pickup scheduling" dm2buy="Manual/external" obizee="In-app" winner="obizee" />
             <FeatureRow feature="Live tracking" dm2buy="Not available" obizee="Built-in" winner="obizee" />
-            <FeatureRow feature="Payment processing" dm2buy="Available" obizee="Razorpay + Paytm built in" winner="obizee" />
+            <FeatureRow feature="Online payments" dm2buy="Available" obizee="Your own Razorpay or Paytm account, connected" winner="obizee" />
             <FeatureRow feature="Setup / website-creation fee" dm2buy="₹0" obizee="₹0" winner="tie" />
             <FeatureRow feature="Custom domain mapping" dm2buy="Not offered" obizee="FREE — DNS & SSL handled" winner="obizee" />
             <FeatureRow feature="Free until" dm2buy="Free to start" obizee="₹50,000 in orders" winner="obizee" />

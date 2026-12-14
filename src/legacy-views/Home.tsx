@@ -168,8 +168,8 @@ const Home = () => {
                 <div className="w-12 h-12 bg-orange-100 rounded-xl flex items-center justify-center mb-6">
                   <CreditCard className="h-6 w-6 text-orange-600" aria-hidden="true" />
                 </div>
-                <h3 className="text-xl font-semibold text-gray-900 mb-4">Payment Processing</h3>
-                <p className="text-gray-600">Accept payments seamlessly with multiple payment options</p>
+                <h3 className="text-xl font-semibold text-gray-900 mb-4">Online Payments</h3>
+                <p className="text-gray-600">Customers pay straight into your own Paytm or Razorpay account</p>
               </div>
             </div>
           </div>

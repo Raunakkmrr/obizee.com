@@ -16,7 +16,7 @@ const BestPlatforms2026 = () => {
       name: "oBizee",
       verdict: "Best overall for Indian small merchants",
       pricing: "0 SUBSCRIPTION. 0 SETUP FEE. FREE mapped custom domain.",
-      pros: ["Same-day hyperlocal delivery via Borzo & Shadowfax", "Delhivery, DTDC, Blue Dart & India Post with per-order rate comparison", "Razorpay & Paytm built in", "Raw materials, vendors & purchase lists", "Customer retention SMS at ₹0.25", "UNLIMITED products & variants, FREE custom domain"],
+      pros: ["Same-day hyperlocal delivery via Borzo & Shadowfax", "Delhivery, DTDC, Blue Dart & India Post with per-order rate comparison", "Your own Razorpay or Paytm account connected", "Raw materials, vendors & purchase lists", "Customer retention SMS at ₹0.25", "UNLIMITED products & variants, FREE custom domain"],
       cons: ["No blog/SEO tools built in", "Newer platform with a smaller user base", "Fewer storefront themes than Shopify"],
     },
     {

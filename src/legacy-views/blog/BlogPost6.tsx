@@ -237,7 +237,7 @@ const BlogPost6 = () => {
             <ComparisonRow feature="WhatsApp selling" dukaan="Excellent" obizee="Share store/order links" winner="dukaan" />
             <ComparisonRow feature="Marketing tools" dukaan="Discount codes, CRM" obizee="Basic (growing)" winner="dukaan" />
             <ComparisonRow feature="Shipping integration" dukaan="Not built-in" obizee="Delhivery + DTDC" winner="obizee" />
-            <ComparisonRow feature="Payment processing" dukaan="Razorpay + others" obizee="Razorpay + Paytm built in" winner="obizee" />
+            <ComparisonRow feature="Online payments" dukaan="Razorpay + others" obizee="Your own Razorpay or Paytm account, connected" winner="obizee" />
             <ComparisonRow feature="Mobile-first" dukaan="Yes" obizee="Yes" winner="tie" />
           </tbody>
         </table>

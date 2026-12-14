@@ -156,7 +156,7 @@ const HinglishPost2 = () => {
           "Apna branded online store — yourbrand.obizee.com",
           "Unlimited products add karein — koi limit nahi",
           "Product photos upload — phone se seedha",
-          "Payment gateway — customers online pay kar sakte hain",
+          "Online payment — seedha aapke apne Razorpay ya Paytm account mein",
           "Order management dashboard — saare orders ek jagah",
           "Shipping integration — Delhivery, DTDC se direct ship karein",
           "Customer data — saare customers ka record",

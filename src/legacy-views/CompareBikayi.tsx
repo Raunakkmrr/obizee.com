@@ -22,7 +22,7 @@ const CompareBikayi = () => {
       stage: "First 100 orders",
       need: "Shipping and payments that do not need three more subscriptions",
       pain: "You are standing in a courier queue, and a customer wants their cake today, not Thursday.",
-      obizee: "Delhivery, DTDC, Blue Dart and India Post with live rate comparison per order. Same-day hyperlocal via Borzo and Shadowfax riders. Razorpay and Paytm built in, with no separate gateway account to open.",
+      obizee: "Delhivery, DTDC, Blue Dart and India Post with live rate comparison per order. Same-day hyperlocal via Borzo and Shadowfax riders. Razorpay and Paytm integrated, with payments going straight into your own merchant account.",
       rival: "Bikayi does not include courier integration, so shipping is a separate subscription and dashboard. There is no same-day hyperlocal option.",
     },
     {
@@ -36,7 +36,7 @@ const CompareBikayi = () => {
 
   const features = [
     { feature: "Same-day hyperlocal delivery", obizee: "Borzo + Shadowfax riders, booked in-app", competitor: false, winner: "obizee" },
-    { feature: "Payment gateway", obizee: "Razorpay + Paytm built in", competitor: "Supported, configured separately", winner: "obizee" },
+    { feature: "Payment gateway", obizee: "Your own Razorpay or Paytm account, connected", competitor: "Supported, configured separately", winner: "obizee" },
     { feature: "Compare courier rates per order", obizee: true, competitor: false, winner: "obizee" },
     { feature: "Raw materials & recipes", obizee: true, competitor: false, winner: "obizee" },
     { feature: "Purchase lists & vendor management", obizee: true, competitor: false, winner: "obizee" },
@@ -63,7 +63,7 @@ const CompareBikayi = () => {
   const faqs = [
     {
       question: "Is oBizee better than Bikayi?",
-      answer: "For sellers who ship physical products, oBizee covers more ground. It includes Delhivery, DTDC, Blue Dart and same-day hyperlocal delivery, Razorpay and Paytm built in, raw-material and vendor tracking and retention SMS, with 0 SUBSCRIPTION. Bikayi builds a strong WhatsApp-led storefront but leaves shipping and inventory depth to other tools.",
+      answer: "For sellers who ship physical products, oBizee covers more ground. It includes Delhivery, DTDC, Blue Dart and same-day hyperlocal delivery, your own Razorpay or Paytm account connected, raw-material and vendor tracking and retention SMS, with 0 SUBSCRIPTION. Bikayi builds a strong WhatsApp-led storefront but leaves shipping and inventory depth to other tools.",
     },
     {
       question: "Does Bikayi have shipping integration?",
@@ -153,7 +153,7 @@ const CompareBikayi = () => {
               </span>
             </h1>
             <p className="text-base sm:text-xl text-gray-600 max-w-3xl mx-auto">
-              oBizee is a Bikayi alternative for Indian sellers with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain, UNLIMITED products and variants, Razorpay and Paytm built in, Delhivery, DTDC and Blue Dart shipping, and same-day hyperlocal delivery via Borzo and Shadowfax. Bikayi's paid plans run to ₹999 a month or more as of 2026 and it has no built-in courier integration. Here is the honest comparison.
+              oBizee is a Bikayi alternative for Indian sellers with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain, UNLIMITED products and variants, your own Razorpay or Paytm account connected, Delhivery, DTDC and Blue Dart shipping, and same-day hyperlocal delivery via Borzo and Shadowfax. Bikayi's paid plans run to ₹999 a month or more as of 2026 and it has no built-in courier integration. Here is the honest comparison.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-gray-500 mt-6">
               <div className="flex items-center gap-1.5">

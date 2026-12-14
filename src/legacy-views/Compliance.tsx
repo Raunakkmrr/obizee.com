@@ -9,16 +9,16 @@ import JsonLd from "@/components/JsonLd";
 const Compliance = () => {
   const paymentFlow = [
     "Customer selects products/services and proceeds to checkout in oBizee.",
-    "oBizee creates a payment order and redirects to Zaakpay hosted payment page.",
-    "Customer completes payment on Zaakpay using UPI/cards/net banking/wallets.",
-    "Zaakpay sends payment status callback to oBizee webhook endpoint.",
-    "oBizee verifies transaction signature/reference and updates order status.",
-    "Merchant dashboard shows paid/pending/failed status and settlement tracking.",
+    "oBizee creates a payment order on the merchant's own Paytm or Razorpay account, using that merchant's credentials.",
+    "Customer completes payment on the gateway's hosted page using UPI/cards/net banking/wallets.",
+    "The gateway sends a signed payment status callback to oBizee.",
+    "oBizee verifies the signature/reference and updates the order status.",
+    "The gateway settles the money directly to the merchant's own bank account. It never passes through oBizee.",
     "Customer receives final payment and order confirmation update.",
   ];
 
   const pciChecklist = [
-    "Hosted checkout model (payment card data entry happens on Zaakpay pages).",
+    "Hosted checkout model (card data entry happens on Paytm or Razorpay pages).",
     "oBizee does not store raw card numbers, CVV, or card PIN in application databases.",
     "TLS encryption is used for browser and API communication.",
     "Access to payment-related admin tools is role-based and authenticated.",
@@ -30,8 +30,10 @@ const Compliance = () => {
   const businessModelPoints = [
     "oBizee is a SaaS platform for small and early-stage Indian businesses.",
     "Merchants use oBizee to manage catalog, form-based order capture, logistics flow, and financial tracking.",
-    "Revenue model is subscription and/or platform service fee based, as published on pricing pages.",
-    "oBizee is a software facilitator and does not operate as a lending or escrow institution.",
+    "Revenue model is a software platform fee, billed to the merchant's oBizee account with a GST invoice, as published on pricing pages.",
+    "oBizee is a software platform and a Paytm reseller. It is not a payment aggregator: it does not collect, hold, pool or settle money on behalf of merchants.",
+    "Each merchant receives payments on their own Paytm MID (applied for through oBizee's reseller KYC process) or their own Razorpay account, and settlement goes directly to that merchant.",
+    "oBizee does not operate as a lending or escrow institution.",
   ];
 
   const jsonLd = {

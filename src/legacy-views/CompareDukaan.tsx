@@ -22,7 +22,7 @@ const CompareDukaan = () => {
       stage: "First 100 orders",
       need: "Shipping and payments that do not need three more subscriptions",
       pain: "You are standing in a courier queue, and a customer wants their cake today, not Thursday.",
-      obizee: "Delhivery, DTDC, Blue Dart and India Post with live rate comparison per order. Same-day hyperlocal via Borzo and Shadowfax riders. Razorpay and Paytm built in, with no separate gateway account to open.",
+      obizee: "Delhivery, DTDC, Blue Dart and India Post with live rate comparison per order. Same-day hyperlocal via Borzo and Shadowfax riders. Razorpay and Paytm integrated, with payments going straight into your own merchant account.",
       rival: "Dukaan has no built-in courier integration, so shipping means a separate Shiprocket-style subscription and a second dashboard. There is no hyperlocal option.",
     },
     {
@@ -36,7 +36,7 @@ const CompareDukaan = () => {
 
   const features = [
     { feature: "Same-day hyperlocal delivery", obizee: "Borzo + Shadowfax riders, booked in-app", competitor: false, winner: "obizee" },
-    { feature: "Payment gateway", obizee: "Razorpay + Paytm built in", competitor: "Supported, configured separately", winner: "obizee" },
+    { feature: "Payment gateway", obizee: "Your own Razorpay or Paytm account, connected", competitor: "Supported, configured separately", winner: "obizee" },
     { feature: "Compare courier rates per order", obizee: true, competitor: false, winner: "obizee" },
     { feature: "Raw materials & recipes", obizee: true, competitor: false, winner: "obizee" },
     { feature: "Purchase lists & vendor management", obizee: true, competitor: false, winner: "obizee" },
@@ -157,7 +157,7 @@ const CompareDukaan = () => {
               </span>
             </h1>
             <p className="text-base sm:text-xl text-gray-600 max-w-3xl mx-auto">
-              oBizee is a Dukaan alternative for Indian sellers with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain, UNLIMITED products and variants, Razorpay and Paytm built in, Delhivery, DTDC and Blue Dart shipping, and same-day hyperlocal delivery through Borzo and Shadowfax. Dukaan's paid plans start at ₹4,999 a year as of 2026, gate a custom domain behind that plan, and have no built-in courier integration. Here is the honest comparison.
+              oBizee is a Dukaan alternative for Indian sellers with 0 SUBSCRIPTION, 0 SETUP FEE, a FREE mapped custom domain, UNLIMITED products and variants, your own Razorpay or Paytm account connected, Delhivery, DTDC and Blue Dart shipping, and same-day hyperlocal delivery through Borzo and Shadowfax. Dukaan's paid plans start at ₹4,999 a year as of 2026, gate a custom domain behind that plan, and have no built-in courier integration. Here is the honest comparison.
             </p>
             <div className="flex flex-wrap items-center justify-center gap-4 text-sm text-gray-500 mt-6">
               <div className="flex items-center gap-1.5">

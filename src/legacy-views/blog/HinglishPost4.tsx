@@ -118,7 +118,7 @@ const HinglishPost4 = () => {
             "Koi monthly ya yearly fees nahi",
             "Phone se poora setup aur manage",
             "Delhivery, DTDC, Blue Dart & same-day hyperlocal shipping built-in",
-            "Payment gateway included",
+            "Apna Razorpay ya Paytm account connect karein",
             "Unlimited products",
           ]}
         />
@@ -265,7 +265,7 @@ const HinglishPost4 = () => {
         {[
           { icon: Smartphone, text: "100% Mobile-First — poora business phone se chalayein, koi laptop nahi chahiye" },
           { icon: Truck, text: "Shipping Integration — Delhivery, DTDC se seedha app se ship karein" },
-          { icon: CreditCard, text: "Payment Gateway — customers online pay kar sakte hain, UPI bhi supported" },
+          { icon: CreditCard, text: "Online Payment — customers seedha aapke apne Razorpay ya Paytm account mein pay karte hain, UPI bhi" },
           { icon: BarChart3, text: "Analytics Dashboard — revenue, orders, popular products sab track karein" },
           { icon: IndianRupee, text: "India Ke Liye Bana — pricing INR mein, Indian courier partners, Indian payment methods" },
         ].map((item) => (

@@ -22,7 +22,7 @@ const CompareInstamojo = () => {
       stage: "First 100 orders",
       need: "Shipping and payments that do not need three more subscriptions",
       pain: "You are standing in a courier queue, and a customer wants their cake today, not Thursday.",
-      obizee: "Delhivery, DTDC, Blue Dart and India Post with live rate comparison per order. Same-day hyperlocal via Borzo and Shadowfax riders. Razorpay and Paytm built in, with no separate gateway account to open.",
+      obizee: "Delhivery, DTDC, Blue Dart and India Post with live rate comparison per order. Same-day hyperlocal via Borzo and Shadowfax riders. Razorpay and Paytm integrated, with payments going straight into your own merchant account.",
       rival: "Instamojo's storefront is payments-first. Courier booking, rate comparison and same-day hyperlocal delivery are not part of it.",
     },
     {
