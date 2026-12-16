@@ -1,12 +1,21 @@
+"use client";
+
+import { useEffect, useState } from "react";
 import storeDirectory from "@/data/storeDirectory.json";
+import { getPublicWebsiteApiUrl } from "@/lib/runtime-config";
 
 /**
- * Every live oBizee shop that has products, A–Z (obizee-ops#505).
+ * Every live oBizee shop that has products, A–Z (obizee-ops#505, #520).
  *
  * The screenshot wall above is a curated set; this is the complete one, so every store
  * Google may index has a link from obizee.com. The list comes from
  * scripts/generate-store-directory.mjs at build time, from the same rules OM's storefront
  * sitemap index applies. Plain links, rendered into the static HTML.
+ *
+ * Fresh without a deploy (#520): the build-time list ships in the HTML, then the browser swaps in
+ * GET /storefront-runtime/store-directory (cached an hour at OM and the edge), so a store that
+ * listed its first product this hour appears now. A response shorter than half the built list is
+ * ignored: an API blip must never shrink the page.
  */
 interface DirectoryStore {
   subDomain: string;
@@ -15,7 +24,12 @@ interface DirectoryStore {
   state?: string;
 }
 
-const stores: DirectoryStore[] = storeDirectory.stores;
+const builtStores: DirectoryStore[] = storeDirectory.stores;
+
+function isDirectoryStore(value: unknown): value is DirectoryStore {
+  const v = value as DirectoryStore;
+  return Boolean(v) && typeof v.subDomain === "string" && /^[a-z0-9-]+$/.test(v.subDomain) && typeof v.name === "string";
+}
 
 function letterOf(name: string): string {
   const first = name.trim().charAt(0).toUpperCase();
@@ -31,9 +45,23 @@ function groupByLetter(list: DirectoryStore[]): Array<[string, DirectoryStore[]]
   return [...groups.entries()].sort(([a], [b]) => (a === "#" ? 1 : b === "#" ? -1 : a.localeCompare(b)));
 }
 
-export const STORE_DIRECTORY_COUNT = stores.length;
-
 export default function StoreDirectory() {
+  const [stores, setStores] = useState<DirectoryStore[]>(builtStores);
+
+  useEffect(() => {
+    const controller = new AbortController();
+    fetch(`${getPublicWebsiteApiUrl()}/storefront-runtime/store-directory`, { signal: controller.signal })
+      .then((res) => (res.ok ? res.json() : null))
+      .then((body: { stores?: unknown[] } | null) => {
+        const fresh = (body?.stores ?? []).filter(isDirectoryStore);
+        if (fresh.length >= builtStores.length / 2) setStores(fresh);
+      })
+      .catch(() => {
+        // Offline or blocked: the built list is already on the page.
+      });
+    return () => controller.abort();
+  }, []);
+
   if (stores.length === 0) return null;
   const groups = groupByLetter(stores);
 

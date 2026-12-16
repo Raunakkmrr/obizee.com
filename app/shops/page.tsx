@@ -1,7 +1,10 @@
 import type { Metadata } from "next";
 import ShopsPageClient from "./ShopsPageClient";
 import { liveShops } from "@/data/liveShops";
-import { STORE_DIRECTORY_COUNT } from "@/components/StoreDirectory";
+import storeDirectory from "@/data/storeDirectory.json";
+
+// The build-time count (the page also refreshes the list in the browser, #520).
+const STORE_DIRECTORY_COUNT = storeDirectory.stores.length;
 
 export const metadata: Metadata = {
   title: "Shops Built on oBizee — Real Indian Sellers, Open Now",
