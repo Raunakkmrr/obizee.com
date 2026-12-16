@@ -5,7 +5,7 @@
   "type": "module",
   "scripts": {
     "dev": "next dev",
-    "prebuild": "find . -path ./node_modules -prune -o \\( -name '._*' -o -name '.DS_Store' -o -name '.fuse_hidden*' \\) -delete 2>/dev/null; true",
+    "prebuild": "find . -path ./node_modules -prune -o \\( -name '._*' -o -name '.DS_Store' -o -name '.fuse_hidden*' \\) -delete 2>/dev/null; true; node scripts/generate-store-directory.mjs",
     "build": "next build",
     "postbuild": "node scripts/prune-private-export.mjs",
     "test:content-release": "EDITORIAL_OUT=out node tests/publication-check.mjs && EDITORIAL_OUT=out node tests/discovery-500-check.mjs && EDITORIAL_OUT=out node tests/release-prep-check.mjs && EDITORIAL_OUT=out node tests/release-html-check.mjs && EDITORIAL_OUT=out node tests/help-layout-check.mjs",

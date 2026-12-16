@@ -1,11 +1,12 @@
 import type { Metadata } from "next";
 import ShopsPageClient from "./ShopsPageClient";
 import { liveShops } from "@/data/liveShops";
+import { STORE_DIRECTORY_COUNT } from "@/components/StoreDirectory";
 
 export const metadata: Metadata = {
   title: "Shops Built on oBizee — Real Indian Sellers, Open Now",
   description:
-    `${liveShops.length} real shops running on oBizee right now — crochet, jewellery, clothing, ` +
+    `${Math.max(STORE_DIRECTORY_COUNT, liveShops.length)} real shops running on oBizee right now — crochet, jewellery, clothing, ` +
     "candles, food and more, run by sellers across India. Open any of them and buy something. " +
     "Sellers pay nothing until their store has taken ₹50,000 in orders. After that, 0 subscription charges — 1% per order, capped at ₹10.",
   keywords:

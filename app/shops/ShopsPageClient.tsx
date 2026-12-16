@@ -6,6 +6,7 @@ import Footer from "@/components/Footer";
 import CTA from "@/components/CTA";
 import ScrollReveal from "@/components/motion/ScrollReveal";
 import { liveShops } from "@/data/liveShops";
+import StoreDirectory from "@/components/StoreDirectory";
 
 /**
  * Every shop on oBizee, browsable — the long form of the homepage shop wall.
@@ -113,6 +114,8 @@ export default function ShopsPageClient() {
           </div>
         </div>
       </section>
+
+      <StoreDirectory />
 
       <CTA />
       <Footer />

@@ -1,0 +1,792 @@
+{
+  "source": "https://prod.obizee.com/storefront-runtime/sitemap-index.xml",
+  "stores": [
+    {
+      "subDomain": "1820fragrances",
+      "name": "18.20 Fragrances",
+      "city": "Ghatanji",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "aadharasafepropertycare",
+      "name": "AADHARA SAFE PROPERTY CARE",
+      "city": "Nellore",
+      "state": "Andhra Pradesh"
+    },
+    {
+      "subDomain": "abs",
+      "name": "Abs",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "subDomain": "accessories",
+      "name": "Accessories 🎀"
+    },
+    {
+      "subDomain": "adrenax",
+      "name": "AdrenaX",
+      "state": "MH"
+    },
+    {
+      "subDomain": "agrimadoodles",
+      "name": "Agrima Doodles",
+      "city": "Pune City",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "alcovein",
+      "name": "alcove.in",
+      "state": "KL"
+    },
+    {
+      "subDomain": "alinacozycorner",
+      "name": "Alina cozy corner",
+      "state": "GJ"
+    },
+    {
+      "subDomain": "andaazofthreads",
+      "name": "andaaz_of_threads",
+      "city": "Lucknow",
+      "state": "UP"
+    },
+    {
+      "subDomain": "ansikafashionandeccesorios",
+      "name": "Ansika Fashion And Eccesorios",
+      "city": "Katgi",
+      "state": "Chattisgarh"
+    },
+    {
+      "subDomain": "artisvara",
+      "name": "ARTISVARA",
+      "city": "B. Pali",
+      "state": "Madhya Pradesh"
+    },
+    {
+      "subDomain": "asfireworks",
+      "name": "AS FIREWORKS",
+      "city": "Sivakasi",
+      "state": "Tamil Nadu"
+    },
+    {
+      "subDomain": "astrapsales",
+      "name": "Astrap Sales",
+      "city": "Nagpur",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "aurabygm",
+      "name": "Auraby.gm",
+      "state": "MP"
+    },
+    {
+      "subDomain": "auraswords",
+      "name": "AuraSwords",
+      "city": "Jodhpur",
+      "state": "RJ"
+    },
+    {
+      "subDomain": "bazaarx",
+      "name": "BazaarX",
+      "state": "MH"
+    },
+    {
+      "subDomain": "bestfitzzfashion",
+      "name": "Bestfitzz Fashion",
+      "city": "Faridpur Durgapur",
+      "state": "WB"
+    },
+    {
+      "subDomain": "blissbowscom",
+      "name": "blissbows_com",
+      "state": "Jharkhand"
+    },
+    {
+      "subDomain": "blossombliss",
+      "name": "Blossom Bliss",
+      "city": "Dibrugarh",
+      "state": "AS"
+    },
+    {
+      "subDomain": "blossoms",
+      "name": "Blossoms",
+      "state": "TN"
+    },
+    {
+      "subDomain": "bonggindia",
+      "name": "Bongg India",
+      "city": "Champahati",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "bracletsandbeyond",
+      "name": "Bracletsandbeyond",
+      "city": "Kannur",
+      "state": "Kerala"
+    },
+    {
+      "subDomain": "brandagain",
+      "name": "Brand Again",
+      "state": "TN"
+    },
+    {
+      "subDomain": "butterflien",
+      "name": "Butterflien",
+      "city": "Bangalore North",
+      "state": "KA"
+    },
+    {
+      "subDomain": "candleofmidnight",
+      "name": "Candle_of__midnight",
+      "city": "Kushinagar",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "subDomain": "chobari",
+      "name": "CHOBARI",
+      "city": "Panvel",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "cibola",
+      "name": "Cibola",
+      "state": "MH"
+    },
+    {
+      "subDomain": "clothing",
+      "name": "Clothing",
+      "state": "Haryana"
+    },
+    {
+      "subDomain": "cozoracreation",
+      "name": "Cozoracreation",
+      "state": "TN"
+    },
+    {
+      "subDomain": "cozyartdreams",
+      "name": "Cozyartdreams",
+      "state": "Jharkhand"
+    },
+    {
+      "subDomain": "craftgallery",
+      "name": "craft gallery",
+      "state": "GJ"
+    },
+    {
+      "subDomain": "crazycrochet",
+      "name": "Crazy Crochet",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "creativeroom",
+      "name": "Creative Room",
+      "city": "Tiruvallur",
+      "state": "TN"
+    },
+    {
+      "subDomain": "crochetbyshaini",
+      "name": "Crochet by shaini",
+      "state": "AS"
+    },
+    {
+      "subDomain": "crochetitems",
+      "name": "Crochet Items",
+      "city": "Panskura",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "crochetbymansi",
+      "name": "Crochetbymansi",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "crochetbypriya",
+      "name": "CrochetByPriya",
+      "city": "Ballabgarh",
+      "state": "Haryana"
+    },
+    {
+      "subDomain": "crystalbeejewels",
+      "name": "Crystalbeejewels",
+      "state": "UP"
+    },
+    {
+      "subDomain": "cufuyfig",
+      "name": "Cufuyfig",
+      "state": "Haryana"
+    },
+    {
+      "subDomain": "deecraftedstudio",
+      "name": "DeeCraftedStudio",
+      "city": "Bengaluru",
+      "state": "KA"
+    },
+    {
+      "subDomain": "doriroots",
+      "name": "dori_roots",
+      "state": "HR"
+    },
+    {
+      "subDomain": "duniadryfruitsspices",
+      "name": "Dunia Dry Fruits & Spices",
+      "state": "MH"
+    },
+    {
+      "subDomain": "elaksfashions",
+      "name": "Elaks Fashions",
+      "city": "Bangalore South",
+      "state": "Karnataka"
+    },
+    {
+      "subDomain": "everblommmmmmmm",
+      "name": "Everblommmmmmmm",
+      "city": "NA",
+      "state": "UP"
+    },
+    {
+      "subDomain": "farchunstore",
+      "name": "Farchun Store",
+      "state": "Rajasthan"
+    },
+    {
+      "subDomain": "fashionrich",
+      "name": "Fashion Rich",
+      "state": "MH"
+    },
+    {
+      "subDomain": "fiora",
+      "name": "Fioraé",
+      "state": "JK"
+    },
+    {
+      "subDomain": "florencescrunchy",
+      "name": "Florence Scrunchy",
+      "city": "Bhiwandi",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "gardennest",
+      "name": "Gardennest",
+      "state": "MP"
+    },
+    {
+      "subDomain": "glyphxstudio",
+      "name": "GlyphX_Studio",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "gothiclane",
+      "name": "Gothic Lane",
+      "state": "MH"
+    },
+    {
+      "subDomain": "guruaadeshguruaadeshshuddhguggul",
+      "name": "Guru Aadesh Guru Aadesh Shuddh Guggul (गुरु आदेश शुद्ध गुग्गुल)",
+      "city": "Bhiwani",
+      "state": "Haryana"
+    },
+    {
+      "subDomain": "handmadegiftstore",
+      "name": "Handmade Giftstore",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "hathkam",
+      "name": "Hathkam",
+      "state": "Kerala"
+    },
+    {
+      "subDomain": "herbalifenutritionvadodara",
+      "name": "Herbalife Nutrition Vadodara",
+      "state": "Gujarat"
+    },
+    {
+      "subDomain": "hunarhouse",
+      "name": "HUNAR House",
+      "city": "Nautanawa",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "subDomain": "inkdoo",
+      "name": "Inkdoo",
+      "state": "Delhi"
+    },
+    {
+      "subDomain": "ivaahjewellery",
+      "name": "Ivaah Jewellery",
+      "state": "Karnataka"
+    },
+    {
+      "subDomain": "jpsweets",
+      "name": "JP Sweets",
+      "state": "Karnataka"
+    },
+    {
+      "subDomain": "jvjewels",
+      "name": "JV Jewels",
+      "state": "DL"
+    },
+    {
+      "subDomain": "jwellicious",
+      "name": "Jwellicious",
+      "city": "Karjat",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "kalaqari",
+      "name": "Kalaqari",
+      "city": "Haveli",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "kashivishwanathpaanbhandar",
+      "name": "Kashi Vishwanath Paan Bhandar",
+      "city": "Varanasi",
+      "state": "UP"
+    },
+    {
+      "subDomain": "kaurcrochets",
+      "name": "Kaurcrochet's",
+      "state": "MH"
+    },
+    {
+      "subDomain": "kavishajewels",
+      "name": "Kavisha Jewels",
+      "city": "New Delhi",
+      "state": "Delhi"
+    },
+    {
+      "subDomain": "kerespublishing",
+      "name": "KeresPublishing",
+      "state": "WB"
+    },
+    {
+      "subDomain": "knotdot",
+      "name": "Knot & Dot",
+      "state": "MH"
+    },
+    {
+      "subDomain": "knotcharm",
+      "name": "Knot Charm",
+      "state": "DL"
+    },
+    {
+      "subDomain": "komaurabeauty",
+      "name": "Komaurabeauty",
+      "state": "Rajasthan"
+    },
+    {
+      "subDomain": "kpore",
+      "name": "KPORE",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "kratischocolatehouse",
+      "name": "Krati's Chocolate House",
+      "city": "Panvel",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "kuraco",
+      "name": "KURA & CO",
+      "state": "Nagaland"
+    },
+    {
+      "subDomain": "gfashion",
+      "name": "KURA & CO.",
+      "state": "NL"
+    },
+    {
+      "subDomain": "kwalitycustomprint",
+      "name": "Kwality Custom Print",
+      "state": "DL"
+    },
+    {
+      "subDomain": "wearlax",
+      "name": "Lax",
+      "city": "Bangalore North",
+      "state": "KA"
+    },
+    {
+      "subDomain": "libasetarannum1",
+      "name": "Libas E Tarannum",
+      "city": "Nautanawa",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "subDomain": "libasetarannum",
+      "name": "Libas-e-tarannum",
+      "city": "Nautanawa",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "subDomain": "littleworld",
+      "name": "Little world",
+      "state": "NL"
+    },
+    {
+      "subDomain": "lunaraa",
+      "name": "Lunaraa",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "meatzee",
+      "name": "Meatzee",
+      "city": "Darbhanga",
+      "state": "Bihar"
+    },
+    {
+      "subDomain": "meerchikan",
+      "name": "Meer Chikan",
+      "city": "Lucknow",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "subDomain": "mg",
+      "name": "Mg",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "miningpustak",
+      "name": "Mining Pustak",
+      "state": "JH"
+    },
+    {
+      "subDomain": "mitraso",
+      "name": "MITRASO",
+      "state": "RJ"
+    },
+    {
+      "subDomain": "mohammedartonline",
+      "name": "Mohammed Art Online",
+      "city": "Lucknow",
+      "state": "UP"
+    },
+    {
+      "subDomain": "moodlelo",
+      "name": "Moodlelo",
+      "state": "Rajasthan"
+    },
+    {
+      "subDomain": "myahcreationz",
+      "name": "Myah Creationz",
+      "state": "DL"
+    },
+    {
+      "subDomain": "niftythriftyarts",
+      "name": "Nifty Thrifty Arts",
+      "city": "New Delhi",
+      "state": "Delhi"
+    },
+    {
+      "subDomain": "niiniicharmss",
+      "name": "niinii.Charmss",
+      "state": "MP"
+    },
+    {
+      "subDomain": "noorluxe",
+      "name": "Noor Luxe",
+      "state": "KA"
+    },
+    {
+      "subDomain": "northgrain",
+      "name": "NORTHGRAIN",
+      "city": "Nellore",
+      "state": "Andhra Pradesh"
+    },
+    {
+      "subDomain": "nusrats",
+      "name": "Nusrat's",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "nuttynibbles",
+      "name": "NuttyNibbles",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "ohtrinkets",
+      "name": "oh.trinkets",
+      "state": "WB"
+    },
+    {
+      "subDomain": "optimabids",
+      "name": "OptimaBids",
+      "state": "KA"
+    },
+    {
+      "subDomain": "pearlsandbeads",
+      "name": "Pearls And Beads",
+      "city": "Panvel",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "peonika",
+      "name": "Peonika",
+      "state": "DL"
+    },
+    {
+      "subDomain": "phonehubmuz",
+      "name": "Phone Hub Muz",
+      "city": "Motipur",
+      "state": "Bihar"
+    },
+    {
+      "subDomain": "poojahaindcrafts",
+      "name": "Pooja Haindcrafts",
+      "city": "Jodhpur",
+      "state": "Rajasthan"
+    },
+    {
+      "subDomain": "praestansaccessories",
+      "name": "Praestans Accessories",
+      "city": "Bangalore South",
+      "state": "KA"
+    },
+    {
+      "subDomain": "queendom",
+      "name": "Queendom",
+      "state": "TN"
+    },
+    {
+      "subDomain": "rbags",
+      "name": "Rá Bags",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "raarebyrn",
+      "name": "Raare By RN",
+      "state": "WB"
+    },
+    {
+      "subDomain": "raritycharmswholesale",
+      "name": "RarityCharms Wholesale",
+      "state": "GJ"
+    },
+    {
+      "subDomain": "reshee",
+      "name": "Resheè",
+      "city": "Rewari",
+      "state": "Haryana"
+    },
+    {
+      "subDomain": "rohtashandmadestore",
+      "name": "Rohtas Handmade Store",
+      "state": "Punjab"
+    },
+    {
+      "subDomain": "roopsringarafancy",
+      "name": "Roopsringara Fancy",
+      "state": "OD"
+    },
+    {
+      "subDomain": "rrbvisioniq",
+      "name": "RRB VISIONIQ",
+      "city": "Ludhiana",
+      "state": "Punjab"
+    },
+    {
+      "subDomain": "sekpro",
+      "name": "Sekpro",
+      "state": "Punjab"
+    },
+    {
+      "subDomain": "shashatelier",
+      "name": "Shash Atelier",
+      "city": "Vellore",
+      "state": "TN"
+    },
+    {
+      "subDomain": "shashacrafts",
+      "name": "Shasha Crafts",
+      "state": "UP"
+    },
+    {
+      "subDomain": "shopvelnora",
+      "name": "Shop velnora",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "sidaac",
+      "name": "sid aac",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "sightflux",
+      "name": "Sightflux",
+      "state": "UP"
+    },
+    {
+      "subDomain": "sitarajewel1",
+      "name": "Sitarajewel",
+      "city": "Pune City",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "smarthub",
+      "name": "Smarthub",
+      "city": "Sardarshahar",
+      "state": "Rajasthan"
+    },
+    {
+      "subDomain": "souupgifts",
+      "name": "SouUp Gifts",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "spiritualchoice",
+      "name": "SPIRITUAL CHOICE",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "subDomain": "sushirollstudio",
+      "name": "Sushi Roll Studio",
+      "city": "Bangalore North",
+      "state": "KA"
+    },
+    {
+      "subDomain": "swariarts",
+      "name": "Swari Arts",
+      "city": "Channapatna",
+      "state": "KA"
+    },
+    {
+      "subDomain": "sweetsale",
+      "name": "SWEET SALE",
+      "city": "Pulwama",
+      "state": "Jammu & Kashmir"
+    },
+    {
+      "subDomain": "talktosreepriya",
+      "name": "Talk To Sreepriya",
+      "state": "Karnataka"
+    },
+    {
+      "subDomain": "tara",
+      "name": "Tara",
+      "state": "WB"
+    },
+    {
+      "subDomain": "thecraftyytrendz",
+      "name": "THE CRAFTYY TRENDZ",
+      "state": "Karnataka"
+    },
+    {
+      "subDomain": "thecreatingseries",
+      "name": "The Creating Series",
+      "city": "Perambur Purasawalkam",
+      "state": "Tamil Nadu"
+    },
+    {
+      "subDomain": "theduodleshop",
+      "name": "the DUOdle shop",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "thefllora",
+      "name": "THE FLLORA",
+      "state": "HR"
+    },
+    {
+      "subDomain": "thevanijewels",
+      "name": "The Vani Jewels",
+      "state": "Gujarat"
+    },
+    {
+      "subDomain": "thewhitelotustwl",
+      "name": "Thewhitelotus.twl",
+      "city": "Gandhidham",
+      "state": "Gujarat"
+    },
+    {
+      "subDomain": "tinyhops",
+      "name": "Tinyhops"
+    },
+    {
+      "subDomain": "trenchbazaarshop",
+      "name": "trenchbazaar.shop",
+      "city": "Midnapore",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "trisahi",
+      "name": "Trisahi",
+      "state": "West Bengal"
+    },
+    {
+      "subDomain": "tsukimoon",
+      "name": "Tsukimoon",
+      "city": "Sanganer",
+      "state": "Rajasthan"
+    },
+    {
+      "subDomain": "twistties",
+      "name": "twist&ties",
+      "city": "Tittagudi",
+      "state": "Tamil Nadu"
+    },
+    {
+      "subDomain": "twohookstorycrochetgiftitems",
+      "name": "Two Hook Story | Crochet Gift Items"
+    },
+    {
+      "subDomain": "uniqueplasticstore",
+      "name": "Unique Plastic Store",
+      "state": "UP"
+    },
+    {
+      "subDomain": "velora",
+      "name": "Velora",
+      "city": "Kanpur",
+      "state": "Uttar Pradesh"
+    },
+    {
+      "subDomain": "velvettwistbydiksha",
+      "name": "Velvet twist by Diksha",
+      "city": "Thane",
+      "state": "MH"
+    },
+    {
+      "subDomain": "wemake",
+      "name": "We Make",
+      "state": "DL"
+    },
+    {
+      "subDomain": "willowforge",
+      "name": "Willow forge",
+      "state": "DL"
+    },
+    {
+      "subDomain": "worldofkikii",
+      "name": "world of kikii",
+      "city": "Nagpur",
+      "state": "Maharashtra"
+    },
+    {
+      "subDomain": "yarnbae",
+      "name": "Yarn Bae",
+      "state": "DL"
+    },
+    {
+      "subDomain": "yellowmellowcrochet",
+      "name": "Yellow Mellow Crochet",
+      "state": "KA"
+    },
+    {
+      "subDomain": "zaibsyarnboutique",
+      "name": "Zaib's Yarn Boutique",
+      "state": "UP"
+    },
+    {
+      "subDomain": "zigomall",
+      "name": "ZIGOMALL",
+      "city": "Delhi",
+      "state": "DL"
+    },
+    {
+      "subDomain": "zonemartgadgetstoys",
+      "name": "Zonemart Toys & gadgets",
+      "city": "Delhi",
+      "state": "DL"
+    }
+  ]
+}
