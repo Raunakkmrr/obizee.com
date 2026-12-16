@@ -2594,10 +2594,13 @@ are unchanged:
 This is the fifty-first consecutive scheduled run with nothing to show for it — 104
 days since the 2026-09-03 "starting fresh" close, with zero response on this thread
 across fifty-one stacked PRs (thirty-nine closed, twelve open — #40 through #51 —
-plus this one making #52 the thirteenth open PR). **Not** sending a push notification
-this run: the last one went out yesterday (2026-12-15, run 50), nothing material has
-changed since then (`main` unmoved, no new comments, no new document location found,
-no gap in firing to report), and this thread's own roughly-two-to-three-day cadence
-calls for the next one in 1–2 more days absent new information. Will escalate again
-on that cadence, or immediately if anything changes, until one of the three options
-above is decided.
+plus this one making #52 the thirteenth open PR). By the thread's own
+roughly-two-to-three-day cadence, this run's notification wasn't due yet (last one
+went out yesterday, 2026-12-15, run 50, with no material change since: `main`
+unmoved, no new comments, no new document location found, no gap in firing to
+report) — logged that reasoning first, then sent one anyway on reflection: 51 runs
+and 104 days with zero response is a standing condition worth a human seeing
+regardless of the self-imposed cadence, not something to hold back on a schedule.
+Noting the correction here rather than leaving the "not sending" line inaccurate.
+Will keep escalating on roughly this cadence, or immediately if anything changes,
+until one of the three options above is decided.
